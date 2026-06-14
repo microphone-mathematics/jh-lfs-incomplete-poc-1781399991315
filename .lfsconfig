@@ -1,0 +1,3 @@
+[lfs]
+	url = https://vhd9s.launch.juliahub.app/lfs
+	skipdownloaderrors = true
